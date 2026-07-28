@@ -1,0 +1,25 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Docs
+DEPLOY.md
+README.md
+*.md
+
+# Env files (never bake secrets into the image)
+.env
+.env.*
+!.env.example
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode
+.idea
+
+# Compose / platform config not needed inside the image
+docker-compose.yml
+render.yaml

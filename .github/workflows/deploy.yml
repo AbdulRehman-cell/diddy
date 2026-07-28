@@ -1,0 +1,78 @@
+name: CI/CD - Build, Verify, Deploy to Render
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Verify required static files exist
+        run: |
+          test -f index.html
+          test -f about.html
+          test -f contact.html
+          test -f network.html
+          test -f partners.html
+          test -f services.html
+          test -f styles.css
+          test -f script.js
+          test -d assets
+          echo "All required files present."
+
+      - name: Lint HTML (basic tag balance check via tidy)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y tidy
+          for f in *.html; do
+            echo "Checking $f"
+            tidy -q -e "$f" || true
+          done
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Docker image (no push, validation only)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile
+          push: false
+          tags: static-site:ci-test
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Smoke test container
+        run: |
+          docker run -d --name ci-test -p 8080:8080 static-site:ci-test
+          for i in {1..10}; do
+            if curl -fs http://localhost:8080/healthz; then
+              echo "Health check passed"
+              break
+            fi
+            echo "Waiting for container..."
+            sleep 2
+          done
+          curl -f http://localhost:8080/healthz
+          docker stop ci-test
+
+  deploy:
+    needs: build-and-verify
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render Deploy Hook
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK_URL" ]; then
+            echo "ERROR: RENDER_DEPLOY_HOOK_URL secret is not set."
+            exit 1
+          fi
+          curl -fsSL -X POST "$RENDER_DEPLOY_HOOK_URL"
+          echo "Deploy triggered on Render."
