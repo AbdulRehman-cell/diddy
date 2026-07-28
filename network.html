@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SuperSmartService | Global Network</title>
+  <meta name="description" content="Explore SuperSmartService's global fulfilment network spanning 20+ warehouses worldwide across USA, Europe, Asia, and Australia." />
+  <!-- Google Fonts: Montserrat (700, 900), Inter (400, 500) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Emoji Favicon: 📦 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📦</text></svg>">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <!-- Preloader (spinner) -->
+  <div id="preloader" aria-label="Loading" role="status">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar glassy sticky">
+    <div class="nav-container">
+      <a class="brand-logo" href="index.html" aria-label="SuperSmartService Home">
+        <span class="logo-icon">📦</span>
+        <span class="brand-text">SuperSmartService</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="network.html" class="active" aria-current="page">Global Network</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="partners.html">Partners</a>
+      </nav>
+      <a class="nav-cta btn-primary" href="contact.html">Get In Touch</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO Section -->
+  <section class="hero reveal">
+    <div class="hero-bg">
+      <img src="assets/brand-1.jpg" alt="Global fulfilment distribution center exterior" width="1600" height="900" loading="eager" />
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">GLOBAL FULFILMENT NETWORK</p>
+      <h1>
+        <span class="accent-bar"></span>
+        <span class="hero-headline">
+          <span class="gradient-text">Connecting <span class="accent-span">20+</span> Warehouses</span>
+          <span class="flowline-underline"></span>
+          <span>Across Four Continents</span>
+        </span>
+      </h1>
+      <p class="hero-subhead">
+        With over 20 warehouses covering the USA, Europe, Asia, and Australia and a combined footprint exceeding 2.5 million sq.ft., SuperSmartService empowers your global e-commerce fulfilment strategy.
+      </p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn-primary">Partner With Us</a>
+        <a href="services.html" class="btn-outline">Explore Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Network Overview Section -->
+  <section class="section network-overview reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Our Global Reach</h2>
+    </div>
+    <p class="section-intro">
+      To serve your customers wherever they shop, we have strategically positioned fulfilment centers worldwide. Our global logistics network allows you to scale effortlessly and deliver faster by storing your inventory closer to your customers.
+    </p>
+    <div class="network-map-container">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/BlankMap-World6.svg" alt="World map showing SuperSmartService warehouse locations" width="1200" height="600" class="network-map" />
+      <!-- Locations pins overlays -->
+      <div class="map-pin" style="top:32%; left:42%;" aria-label="Warehouse: New York, USA" title="Warehouse: New York, USA">
+        <svg class="pin-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="10" r="3" fill="var(--primary)" /><path d="M12 21s-4-4.5-4-8a4 4 0 0 1 8 0c0 3.5-4 8-4 8z" fill="var(--primary)" opacity=".3"/></svg>
+      </div>
+      <div class="map-pin" style="top:39%; left:48%;" aria-label="Warehouse: Berlin, Germany" title="Warehouse: Berlin, Germany">
+        <svg class="pin-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="10" r="3" fill="var(--primary)" /><path d="M12 21s-4-4.5-4-8a4 4 0 0 1 8 0c0 3.5-4 8-4 8z" fill="var(--primary)" opacity=".3"/></svg>
+      </div>
+      <div class="map-pin" style="top:50%; left:37%;" aria-label="Warehouse: Mumbai, India" title="Warehouse: Mumbai, India">
+        <svg class="pin-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="10" r="3" fill="var(--primary)" /><path d="M12 21s-4-4.5-4-8a4 4 0 0 1 8 0c0 3.5-4 8-4 8z" fill="var(--primary)" opacity=".3"/></svg>
+      </div>
+      <div class="map-pin" style="top:44%; left:60%;" aria-label="Warehouse: Sydney, Australia" title="Warehouse: Sydney, Australia">
+        <svg class="pin-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="10" r="3" fill="var(--primary)" /><path d="M12 21s-4-4.5-4-8a4 4 0 0 1 8 0c0 3.5-4 8-4 8z" fill="var(--primary)" opacity=".3"/></svg>
+      </div>
+      <div class="map-pin" style="top:37%; left:43.8%;" aria-label="Warehouse: London, UK" title="Warehouse: London, UK">
+        <svg class="pin-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="10" r="3" fill="var(--primary)" /><path d="M12 21s-4-4.5-4-8a4 4 0 0 1 8 0c0 3.5-4 8-4 8z" fill="var(--primary)" opacity=".3"/></svg>
+      </div>
+      <!-- Pulses on pins handled by CSS animation -->
+    </div>
+  </section>
+
+  <!-- Warehouse Highlights Section -->
+  <section class="section warehouse-highlights reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Strategic Warehouse Locations</h2>
+    </div>
+    <p class="section-intro">
+      Each warehouse in our network is equipped with state-of-the-art technology and expert logistics staff operating 7 days a week. This ensures your orders are picked, packed, and dispatched within 24 hours, every time.
+    </p>
+    <div class="features-grid">
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-1.jpg" alt="Exterior view of a modern logistics warehouse in USA" width="400" height="260" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <h3>United States Warehouses</h3>
+          <p>
+            Multiple fulfilment centers from East to West Coast, optimized for fast domestic and international shipping with advanced inventory management.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-4.jpg" alt="External view of European distribution centre in Germany" width="400" height="260" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <h3>European Warehousing Network</h3>
+          <p>
+            Centrally located warehouses in Germany and UK provide reliable coverage to EU and UK markets with comprehensive compliance and value-added services.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-6.jpg" alt="Modern Asian warehouse interior with staff packing orders" width="400" height="260" loading="lazy" />
+        </div>
+        <div class="feature-content">
+          <h3>Asia-Pacific Coverage</h3>
+          <p>
+            Facilities in India and Australia designed to support fast-growing e-commerce markets with seamless cross-border logistics and returns processing.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- How Our Network Works Section -->
+  <section class="section how-it-works reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>How Our Global Network Works</h2>
+    </div>
+    <div class="process-steps">
+      <article class="process-step glassy">
+        <span class="step-number">1</span>
+        <h3>Inventory Intake & Storage</h3>
+        <p>Your stock is received and securely stored in the warehouse closest to your key markets, ensuring reduced transit times and lower shipping costs.</p>
+      </article>
+      <article class="process-step glassy">
+        <span class="step-number">2</span>
+        <h3>Real-Time Order Management</h3>
+        <p>Our cutting-edge Order Management System (OMS) provides transparent tracking for every order from picking through shipment, accessible anytime.</p>
+      </article>
+      <article class="process-step glassy">
+        <span class="step-number">3</span>
+        <h3>Efficient Picking & Packing</h3>
+        <p>Orders are carefully assembled and packaged using your branding preferences, with quality checks to ensure accuracy and presentation.</p>
+      </article>
+      <article class="process-step glassy">
+        <span class="step-number">4</span>
+        <h3>Fast Shipping & Delivery</h3>
+        <p>Shipments are dispatched within 24 hours using reliable carriers, maximizing delivery speed and customer satisfaction worldwide.</p>
+      </article>
+      <article class="process-step glassy">
+        <span class="step-number">5</span>
+        <h3>Returns & Reverse Logistics</h3>
+        <p>Returns are processed transparently and efficiently within our global warehouses, helping you maintain excellent customer service and cost control.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Video Showcase Section -->
+  <section class="section video-showcase reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>See Our Network in Action</h2>
+    </div>
+    <div class="video-wrapper">
+      <iframe width="100%" height="480" src="https://www.youtube.com/embed/ZZOegT3Whks" title="SuperSmartService Global Fulfilment Network Overview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer glassy">
+    <div class="footer-container">
+      <div class="footer-col footer-contact">
+        <h3>Get In Touch</h3>
+        <p>Email: <a href="mailto:partnerships@supersmartservice.co.uk" class="link-primary">partnerships@supersmartservice.co.uk</a></p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://www.facebook.com/uksupersmartservice/" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">
+            <svg aria-hidden="true" focusable="false" width="24" height="24" fill="var(--primary)" viewBox="0 0 24 24"><path d="M22.675 0h-21.35C.596 0 0 .593 0 1.326v21.348C0 23.408.596 24 1.325 24H12.81v-9.294H9.692v-3.622h3.117V8.413c0-3.093 1.894-4.776 4.66-4.776 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.796.716-1.796 1.764v2.314h3.59l-.467 3.622h-3.124V24h6.116C23.403 24 24 23.408 24 22.674V1.326C24 .593 23.403 0 22.675 0z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/super-smart-service-ltd/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+            <svg aria-hidden="true" focusable="false" width="24" height="24" fill="var(--primary)" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.327-.027-3.036-1.849-3.036-1.85 0-2.134 1.445-2.134 2.941v5.664H9.355v-11.48h3.415v1.569h.048c.476-.9 1.635-1.849 3.364-1.849 3.599 0 4.267 2.368 4.267 5.451v6.309zM5.337 7.433c-1.144 0-2.07-.926-2.07-2.07 0-1.144.926-2.07 2.07-2.07 1.145 0 2.07.926 2.07 2.07 0 1.144-.925 2.07-2.07 2.07zm1.777 13.019H3.56v-11.48h3.554v11.48zM22.225 0H1.771C.792 0 0 .774 0 1.728v20.543C0 23.21.792 24 1.771 24h20.451c.978 0 1.778-.79 1.778-1.729V1.728C24 .774 23.203 0 22.225 0z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-quicklinks">
+        <h3>Quick Links</h3>
+        <nav aria-label="Footer navigation - Quick Links">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="network.html" aria-current="page">Global Network</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright © Super Smart Service Ltd 2020. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

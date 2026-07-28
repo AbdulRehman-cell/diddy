@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | SuperSmartService Ecommerce Fulfilment Solutions</title>
+  <meta name="description" content="Explore Super Smart Service's full suite of global fulfilment, warehousing, Amazon, returns processing, and logistics services. Discover how we drive scalable business growth.">
+  <!-- Google Fonts: Montserrat (700, 900), Inter (400, 500) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Emoji Favicon: 📦 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📦</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <!-- Preloader (spinner) -->
+  <div id="preloader" aria-label="Loading" role="status">
+    <div class="spinner"></div>
+  </div>
+  <!-- Sticky Navbar -->
+  <header class="navbar glassy sticky">
+    <div class="nav-container">
+      <a class="brand-logo" href="index.html" aria-label="SuperSmartService Home">
+        <span class="logo-icon">📦</span>
+        <span class="brand-text">SuperSmartService</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="network.html">Global Network</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="partners.html">Partners</a>
+      </nav>
+      <a class="nav-cta btn-primary" href="contact.html">Get In Touch</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SERVICES HERO -->
+  <section class="hero services-hero reveal">
+    <div class="hero-bg">
+      <img src="assets/brand-4.jpg" alt="Warehouse logistics staff working" width="1600" height="900" loading="eager">
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">OUR SERVICES</p>
+      <h1>
+        <span class="accent-bar"></span>
+        <span class="hero-headline">
+          <span class="gradient-text">Powerful <span class="accent-span">Ecommerce Fulfilment</span></span>
+          <span class="flowline-underline"></span>
+          <span>for Global Brands</span>
+        </span>
+      </h1>
+      <p class="hero-subhead">
+        Unlock full-stack fulfilment, warehousing, returns, and Amazon services tailored for seamless scaling. SuperSmartService delivers efficient, transparent, and fully trackable solutions across four continents.
+      </p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn-primary">Request a Quote</a>
+        <a href="#features" class="btn-outline">Browse All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Proposition / Benefits -->
+  <section class="section benefits reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Our E-Commerce Fulfilment Solution Benefits</h2>
+    </div>
+    <div class="benefits-grid">
+      <article class="benefit-card glassy">
+        <div class="benefit-icon">
+          <!-- Inline SVG: Checklist -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="17" stroke="#008cff" stroke-width="2"/><path d="M26 12l-9 12-7-5" stroke="#ff7700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="benefit-content">
+          <h3>24-Hour Dispatch Guarantee</h3>
+          <p>Every order is prepared and shipped within 24 hours, regardless of carrier—ensuring rapid delivery and customer satisfaction.</p>
+        </div>
+      </article>
+      <article class="benefit-card glassy">
+        <div class="benefit-icon">
+          <!-- Inline SVG: Warehouse -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="6" y="14" width="24" height="16" rx="3" stroke="#ff7700" stroke-width="2"/><path d="M18 14v16" stroke="#008cff" stroke-width="2"/><ellipse cx="18" cy="9" rx="10" ry="5" stroke="#c9272c" stroke-width="2"/></svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Global Warehouse Network</h3>
+          <p>20+ fulfilment centers spanning USA, Europe, Asia, and Australia; 2.5M+ sq.ft. space for scalable business growth.</p>
+        </div>
+      </article>
+      <article class="benefit-card glassy">
+        <div class="benefit-icon">
+          <!-- Inline SVG: Globe -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="17" stroke="#008cff" stroke-width="2"/><path d="M5 18h26M18 5c7 0 13 6 13 13s-6 13-13 13S5 25 5 18 11 5 18 5z" stroke="#ff7700" stroke-width="2"/></svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Seamless Integration</h3>
+          <p>Effortless e-commerce integration with flexible, customisable fulfilment options tailored to your online store.</p>
+        </div>
+      </article>
+      <article class="benefit-card glassy">
+        <div class="benefit-icon">
+          <!-- Inline SVG: Chart Up -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="8" y="18" width="4" height="10" rx="2" fill="#ff7700"/><rect x="16" y="10" width="4" height="18" rx="2" fill="#008cff"/><rect x="24" y="24" width="4" height="4" rx="2" fill="#c9272c"/><path d="M8 28l8-18 8 10" stroke="#ff7700" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Transparent Pricing</h3>
+          <p>Clear, easy-to-understand pricing for storage, transport, and fulfilment—no hidden surprises, total control over costs.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Full Services Listing -->
+  <section class="section services-list reveal" id="features">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Services Overview</h2>
+    </div>
+    <div class="features-grid">
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-7.jpg" alt="Order fulfilment process" width="400" height="260">
+        </div>
+        <div class="feature-content">
+          <h3>Global Ecommerce Fulfilment</h3>
+          <p>
+            Effortless integration for your online store—fast, reliable, and scalable fulfilment solutions across the US, Europe, Asia & Australia. We prepare and dispatch every order within 24 hours.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-11.jpg" alt="Warehouse interior" width="400" height="260">
+        </div>
+        <div class="feature-content">
+          <h3>Turn-Key Warehousing & Distribution</h3>
+          <p>
+            Over 2.5 million sq.ft. of warehouse space. Our network delivers centralised storage, seamless B2B logistics, and reduction in overhead costs, backed by full order visibility and transparent pricing.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-12.jpg" alt="Staff at work processing orders" width="400" height="260">
+        </div>
+        <div class="feature-content">
+          <h3>Amazon SFP & Vendor Services</h3>
+          <p>
+            Expert handling of Amazon Seller Fulfilled Prime, Vendor Central, returns and removal orders—customised fulfilment that meets your clients’ expectations and compliance demands.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-5.jpg" alt="Branded packages ready for shipment" width="400" height="260">
+        </div>
+        <div class="feature-content">
+          <h3>Returns Processing</h3>
+          <p>
+            Efficient reverse logistics with packaged returns managed transparently, to keep costs controlled and customer service excellent.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-2.png" alt="Warehouse removal orders in progress" width="400" height="260">
+        </div>
+        <div class="feature-content">
+          <h3>Removal Orders</h3>
+          <p>
+            Streamlined handling of removal requests for obsolete inventory, compliant to Amazon and merchant requirements, minimising lost sales and slow-moving stock.
+          </p>
+        </div>
+      </article>
+      <article class="feature-card glassy">
+        <div class="feature-image">
+          <img src="assets/brand-1.jpg" alt="Team tracking shipments in fulfilment center" width="400" height="260">
+        </div>
+        <div class="feature-content">
+          <h3>Order Management System (OMS)</h3>
+          <p>
+            Advanced OMS with full lifecycle tracking—pick up, dispatch, delivery and returns. Real-time visibility, granular analytics, and control over storage and transport at your fingertips.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- How It Works / Process Steps -->
+  <section class="section process reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>How Our Warehousing & Distribution Solutions Can Work For You</h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step glassy">
+        <div class="step-number">1</div>
+        <div class="step-image">
+          <img src="assets/brand-8.jpg" alt="Inbound inventory received at warehouse" width="220" height="140">
+        </div>
+        <div class="step-content">
+          <h3>Inventory Receipt</h3>
+          <p>We receive your goods at one of our global warehouses and verify condition and quantity, ready for immediate storage and fulfilment.</p>
+        </div>
+      </div>
+      <div class="process-step glassy">
+        <div class="step-number">2</div>
+        <div class="step-image">
+          <img src="assets/brand-10.jpg" alt="Team picking and packing orders" width="220" height="140">
+        </div>
+        <div class="step-content">
+          <h3>Order Picking & Packing</h3>
+          <p>Our experienced staff pick and securely pack your orders using best-in-class techniques, ensuring accuracy and brand presentation.</p>
+        </div>
+      </div>
+      <div class="process-step glassy">
+        <div class="step-number">3</div>
+        <div class="step-image">
+          <img src="assets/brand-12.jpg" alt="Warehouse outbound shipment" width="220" height="140">
+        </div>
+        <div class="step-content">
+          <h3>Fast Dispatch</h3>
+          <p>Orders are dispatched within 24 hours via your chosen carrier—tracked, documented, and always visible in your OMS dashboard.</p>
+        </div>
+      </div>
+      <div class="process-step glassy">
+        <div class="step-number">4</div>
+        <div class="step-image">
+          <img src="assets/brand-5.jpg" alt="Returns processing area" width="220" height="140">
+        </div>
+        <div class="step-content">
+          <h3>Returns Handling</h3>
+          <p>Received returns are processed promptly, with clear inventory reconciliation and customer notification to maintain satisfaction.</p>
+        </div>
+      </div>
+    </div>
+    <div class="process-video">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/7qT3_7BEKzo" title="How Fulfilment Works" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value-Add & Amazon Offerings -->
+  <section class="section amazon-offerings reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Amazon & Value-Added Services</h2>
+    </div>
+    <div class="offerings-grid">
+      <article class="offering-card glassy">
+        <div class="offering-icon">
+          <!-- Inline SVG: Prime/Amazon -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="3" y="8" width="30" height="20" rx="3" stroke="#c9272c" stroke-width="2"/><rect x="10" y="14" width="16" height="10" rx="2" fill="#ff7700"/><path d="M18 14v10" stroke="#008cff" stroke-width="2"/></svg>
+        </div>
+        <div class="offering-content">
+          <h3>Amazon SFP & Vendor Central</h3>
+          <p>Specialist support for Seller Fulfilled Prime and Vendor Central integration, compliance, and daily operations—maximise your Amazon capabilities.</p>
+        </div>
+      </article>
+      <article class="offering-card glassy">
+        <div class="offering-icon">
+          <!-- Inline SVG: Return arrow -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="17" stroke="#ff7700" stroke-width="2"/><path d="M20 26l-6-8 6-8" stroke="#008cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="offering-content">
+          <h3>Returns Processing</h3>
+          <p>Transparent and efficient management of returned goods, minimising downtime while protecting your margins and reputation.</p>
+        </div>
+      </article>
+      <article class="offering-card glassy">
+        <div class="offering-icon">
+          <!-- Inline SVG: Package removal -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="9" y="14" width="18" height="14" rx="3" stroke="#ff7700" stroke-width="2"/><path d="M18 14v14" stroke="#008cff" stroke-width="2"/><polygon points="18,7 22,11 14,11" fill="#c9272c"/></svg>
+        </div>
+        <div class="offering-content">
+          <h3>Removal Orders</h3>
+          <p>Proactive removal and management of unneeded inventory, ensuring compliance with Amazon and other platforms.</p>
+        </div>
+      </article>
+      <article class="offering-card glassy">
+        <div class="offering-icon">
+          <!-- Inline SVG: Integration -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="17" stroke="#008cff" stroke-width="2"/><rect x="10" y="10" width="16" height="16" rx="5" stroke="#ff7700" stroke-width="2"/></svg>
+        </div>
+        <div class="offering-content">
+          <h3>Effortless E-Commerce Integration</h3>
+          <p>Integrate your store in minutes with our API or platform connectors—manage fulfilment, invoicing, and delivery from a single dashboard.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner reveal">
+    <div class="cta-banner-content glassy">
+      <h2>
+        Ready to Elevate Your Fulfilment?
+        <span class="flowline-underline"></span>
+      </h2>
+      <p>
+        Speak to a SuperSmartService expert and discover how our global network and advanced systems can unlock growth for your business.
+      </p>
+      <a href="contact.html" class="btn-primary">Get Started Today</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer glassy">
+    <div class="footer-main">
+      <a href="index.html" class="footer-logo" aria-label="SuperSmartService Home">
+        <span class="logo-icon">📦</span>
+        <span class="brand-text">SuperSmartService</span>
+      </a>
+      <nav class="footer-links">
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="network.html">Global Network</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services.html#features">E-Commerce Fulfilment</a></li>
+            <li><a href="services.html#features">Warehousing & Distribution</a></li>
+            <li><a href="services.html#features">Amazon SFP & Vendor</a></li>
+            <li><a href="services.html#features">Returns Processing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Get In Touch</h3>
+          <ul>
+            <li>
+              <a href="mailto:partnerships@supersmartservice.co.uk">
+                partnerships@supersmartservice.co.uk
+              </a>
+            </li>
+          </ul>
+          <div class="footer-social">
+            <h3>Follow</h3>
+            <a href="https://www.facebook.com/uksupersmartservice/" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H7v-3h3.5V9.2c0-3.4 2-5 4.9-5 1.4 0 2.9.25 2.9.25v3.2H17.2C16.16 7.45 15.7 8.15 15.7 9v2h2.8l-.45 3h-2.35v7A10 10 0 0 0 22 12z" fill="#008cff"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/super-smart-service-ltd/" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#ff7700"/><path d="M17 8h.01M12 11v5m0-5a2 2 0 0 1 2 2v3m0-3a2 2 0 0 0-2 2v3m-4-7h.01M5 8a2 2 0 0 1 2 2v3a2 2 0 0 0-2 2v3m14-7v7" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="7" cy="8" r="1" fill="#fff"/><circle cx="17" cy="8" r="1" fill="#fff"/></svg>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © Super Smart Service Ltd 2020. All right reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

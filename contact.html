@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | SuperSmartService</title>
+  <meta name="description" content="Contact Super Smart Service for expert e-commerce fulfilment, global warehousing, and logistics solutions.">
+  <!-- Google Fonts: Montserrat (700, 900), Inter (400, 500) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Emoji Favicon: 📦 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📦</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <!-- Preloader (spinner) -->
+  <div id="preloader" aria-label="Loading" role="status">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar glassy sticky">
+    <div class="nav-container">
+      <a class="brand-logo" href="index.html" aria-label="SuperSmartService Home">
+        <span class="logo-icon">📦</span>
+        <span class="brand-text">SuperSmartService</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="network.html">Global Network</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="partners.html">Partners</a>
+      </nav>
+      <a class="nav-cta btn-primary" href="contact.html">Get In Touch</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Contact Section -->
+  <section class="hero hero-contact reveal">
+    <div class="hero-bg">
+      <img src="assets/brand-10.jpg" alt="Warehouse exterior global fulfilment" width="1600" height="900" loading="eager">
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content hero-contact-content">
+      <p class="hero-eyebrow">Get In Touch</p>
+      <h1>
+        <span class="accent-bar"></span>
+        <span class="hero-headline">
+          <span class="gradient-text">Partner with <span class="accent-span">SuperSmartService</span></span>
+          <span class="flowline-underline"></span>
+          <span>for scalable fulfilment</span>
+        </span>
+      </h1>
+      <p class="hero-subhead">
+        Connect with our expert team for tailored e-commerce fulfilment, global warehousing solutions, and logistics that empower your growth.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contact-form" class="btn-primary">Send an Enquiry</a>
+        <a href="mailto:partnerships@supersmartservice.co.uk" class="btn-outline">Email Partnerships</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info Section -->
+  <section class="section contact-main reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Quick Contact</h2>
+    </div>
+    <div class="contact-grid">
+      <!-- Contact Form Card -->
+      <div class="contact-card glassy" id="contact-form" tabindex="0" aria-labelledby="contact-form-heading">
+        <h3 id="contact-form-heading">Send Us a Message</h3>
+        <form action="mailto:partnerships@supersmartservice.co.uk" method="POST" enctype="text/plain" autocomplete="off">
+          <div class="form-fields">
+            <div class="form-group">
+              <label for="name">Name<span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email<span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="Email" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="Company" autocomplete="organization" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message<span aria-hidden="true">*</span></label>
+              <textarea id="message" name="Message" rows="6" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary">Submit Enquiry</button>
+        </form>
+        <p class="form-note">
+          Our team aims to reply within one business day. For urgent enquiries, use the direct email below.
+        </p>
+      </div>
+
+      <!-- Contact Info + Team Card -->
+      <div class="contact-card glassy" tabindex="0" aria-labelledby="contact-info-heading">
+        <h3 id="contact-info-heading">Contact Information</h3>
+        <ul class="contact-list">
+          <li>
+            <svg width="22" height="22" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="11" fill="#ff7700"/><path d="M6 9.386V15h10V9.386l-5-3.606-5 3.606zm5-2.302 5 3.606V15H6V10.69l5-3.606z" fill="#f3f6fa"/></svg>
+            <a href="mailto:partnerships@supersmartservice.co.uk">partnerships@supersmartservice.co.uk</a>
+          </li>
+          <li>
+            <svg width="22" height="22" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="11" fill="#008cff"/><path d="M11 5.5a6.5 6.5 0 011 12.943v-1.616a4.15 4.15 0 1 0-2.08 0v1.616A6.5 6.5 0 0111 5.5z" fill="#f3f6fa"/></svg>
+            <span>Worldwide Fulfilment | 7 days/week</span>
+          </li>
+        </ul>
+        <div class="team-visual">
+          <img src="assets/brand-8.jpg" alt="Logistics team at work" width="320" height="180">
+        </div>
+        <div class="contact-social">
+          <span>Follow</span>
+          <a href="https://www.facebook.com/uksupersmartservice/" target="_blank" rel="noopener" aria-label="SuperSmartService Facebook">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="11" fill="#008cff"/><path d="M12.28 17v-4.096h1.379l.207-1.603h-1.586v-1.025c0-.464.129-.779.799-.779h.852V8.097a11.12 11.12 0 0 0-1.153-.056c-1.141 0-1.923.697-1.923 1.98v1.084h-1.291v1.603h1.291V17h1.293z" fill="#f3f6fa"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/super-smart-service-ltd/" target="_blank" rel="noopener" aria-label="SuperSmartService LinkedIn">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="11" fill="#c9272c"/><path d="M7.156 8.493h2.147v1.004h.03a2.357 2.357 0 0 1 2.12-1.164c2.267 0 2.686 1.492 2.686 3.428V17h-2.147v-3.496c0-.834-.016-1.902-1.16-1.902-1.162 0-1.34.91-1.34 1.847V17H7.156V8.493zM12.879 7.048c-.722 0-1.171-.648-1.171-1.163 0-.515.45-1.164 1.171-1.164.723 0 1.171.649 1.171 1.164 0 .515-.448 1.163-1.171 1.163zM8.23 9.063v7.937H6.083V9.063h2.147z" fill="#f3f6fa"/></svg>
+          </a>
+        </div>
+        <div class="contact-excerpt">
+          <strong>Super Smart Service Ltd</strong><br>
+          International Fulfilment Headquarters<br>
+          Over 20 global warehouses, 2.5M+ sq.ft.<br>
+          <span class="contact-country"> UK | USA | Europe | Asia | Australia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section: Global Offices -->
+  <section class="section contact-map reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Global Presence</h2>
+    </div>
+    <div class="map-card glassy">
+      <div class="map-wrapper">
+        <img src="assets/brand-2.png" alt="Global distribution center locations map" width="600" height="320" />
+        <!-- Animated warehouse pins (pulse effect) -->
+        <div class="map-pins">
+          <span class="map-pin pin-uk" title="UK"></span>
+          <span class="map-pin pin-usa" title="USA"></span>
+          <span class="map-pin pin-europe" title="Europe"></span>
+          <span class="map-pin pin-asia" title="Asia"></span>
+          <span class="map-pin pin-aus" title="Australia"></span>
+        </div>
+      </div>
+      <div class="map-legend">
+        <span class="legend-dot legend-uk"></span> UK
+        <span class="legend-dot legend-usa"></span> USA
+        <span class="legend-dot legend-europe"></span> Europe
+        <span class="legend-dot legend-asia"></span> Asia
+        <span class="legend-dot legend-aus"></span> Australia
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section: Warehouses & Team -->
+  <section class="section contact-gallery reveal">
+    <div class="section-heading">
+      <div class="accent-vertical"></div>
+      <h2>Our Facilities & Team</h2>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item">
+        <img src="assets/brand-3.jpg" alt="Fulfilment warehouse interior" width="600" height="360">
+        <figcaption>UK Main Warehouse</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="assets/brand-4.jpg" alt="Distribution center exterior" width="600" height="360">
+        <figcaption>Global Distribution Center</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="assets/brand-7.jpg" alt="Order fulfilment process" width="600" height="360">
+        <figcaption>Order Preparation & Dispatch</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="assets/brand-8.jpg" alt="Team at work in logistics office" width="600" height="360">
+        <figcaption>Logistics Operations Team</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer reveal">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-icon">📦</span>
+        <span class="brand-text">SuperSmartService</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="network.html">Global Network</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="partners.html">Partners</a>
+      </nav>
+      <div class="footer-contact">
+        <span>Quick Links:</span>
+        <a href="mailto:partnerships@supersmartservice.co.uk">partnerships@supersmartservice.co.uk</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/uksupersmartservice/" target="_blank" aria-label="SuperSmartService on Facebook">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="11" fill="#008cff"/><path d="M12.28 17v-4.096h1.379l.207-1.603h-1.586v-1.025c0-.464.129-.779.799-.779h.852V8.097a11.12 11.12 0 0 0-1.153-.056c-1.141 0-1.923.697-1.923 1.98v1.084h-1.291v1.603h1.291V17h1.293z" fill="#f3f6fa"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/company/super-smart-service-ltd/" target="_blank" aria-label="SuperSmartService on LinkedIn">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="11" fill="#c9272c"/><path d="M7.156 8.493h2.147v1.004h.03a2.357 2.357 0 0 1 2.12-1.164c2.267 0 2.686 1.492 2.686 3.428V17h-2.147v-3.496c0-.834-.016-1.902-1.16-1.902-1.162 0-1.34.91-1.34 1.847V17H7.156V8.493zM12.879 7.048c-.722 0-1.171-.648-1.171-1.163 0-.515.45-1.164 1.171-1.164.723 0 1.171.649 1.171 1.164 0 .515-.448 1.163-1.171 1.163zM8.23 9.063v7.937H6.083V9.063h2.147z" fill="#f3f6fa"/></svg>
+        </a>
+      </div>
+      <div class="footer-copy">
+        Copyright © Super Smart Service Ltd 2020. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
